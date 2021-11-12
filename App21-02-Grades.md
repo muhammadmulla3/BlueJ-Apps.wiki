@@ -99,8 +99,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. There is no user interface 
+2. The application only allows one mark per module. Therefore, it only has one assignment
+3. No from for extra credit
+4. For a better experience, test scores should be turned into percentages
+5. You can only add 4 modules which is very limited
