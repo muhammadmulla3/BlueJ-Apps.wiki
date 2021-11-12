@@ -62,6 +62,8 @@ The following tests should be carried out first without any coding:-
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
 
+[link to screenshot](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app212-grades/tests/Screenshot%202021-11-12%20at%2013.10.37.png)
+
 ## Testing Stage 2
 You will see that the Student class cannot print out grades, module details or marks.  
 
@@ -87,7 +89,7 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app212-grades/tests/Screenshot%202021-11-12%20at%2013.10.37.png)     
+[Link to the Terminal Window Tests Stage 1]()     
 [Link to the Terminal Window Tests Stage 2]()
 
 ## Evaluation
