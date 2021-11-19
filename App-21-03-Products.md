@@ -82,8 +82,8 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Stock could be automatically renewed when it is low
+2. No user interface
+3. Return products section
+4. Price of the products are not shown 
+5. Can't remove objects by ID
