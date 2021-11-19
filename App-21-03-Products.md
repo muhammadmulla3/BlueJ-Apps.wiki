@@ -68,7 +68,7 @@ Test stage 2 of your app by:-
 5. Buying different quantities (1-10) of 10 products
 6. Selling different quantities (1-10) of 10 products
 
-![test stage]()
+![test stage](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/Screenshot%202021-11-19%20at%2016.48.43.png)
 
 7. Remove a product
 8. List all products that start with a phrase (e.g. "Samsung")
