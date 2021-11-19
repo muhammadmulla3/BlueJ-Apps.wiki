@@ -62,6 +62,9 @@ Test stage 2 of your app by:-
 
 3. Adding 10 unique products
 4. Listing 10 Products
+
+![test stage](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/Screenshot%202021-11-19%20at%2016.36.44.png)
+
 5. Buying different quantities (1-10) of 10 products
 6. Selling different quantities (1-10) of 10 products
 7. Remove a product
@@ -71,7 +74,9 @@ Test stage 2 of your app by:-
 <em>To be added by the student</em>
 
 [Tests Stage 1](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/Test1.txt)     
-[Tests Stage 2]()        
+[Tests Stage 2(Part 1/2)]() 
+[Tests Stage 2](Part 3/4)
+[Tests Stage 2]()       
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
