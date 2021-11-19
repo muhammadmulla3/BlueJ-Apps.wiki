@@ -82,8 +82,6 @@ Test stage 2 of your app by:-
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
-
 1. Feature/Improvement/Limitation
 2. Feature/Improvement/Limitation
 3. Feature/Improvement/Limitation
