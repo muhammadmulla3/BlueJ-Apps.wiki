@@ -75,7 +75,7 @@ Test stage 2 of your app by:-
 
 [Tests Stage 1](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/Test1.txt)     
 [Tests Stage 2(Part 1/2)]() 
-[Tests Stage 2](Part 3/4)
+[Tests Stage 2(Part 3/4)](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/products.txt)
 [Tests Stage 2]()       
 
 ## Evaluation
