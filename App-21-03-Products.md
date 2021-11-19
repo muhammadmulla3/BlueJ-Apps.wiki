@@ -74,12 +74,10 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
-
 [Tests Stage 1](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/Test1.txt)        
 [Tests Stage 2(Part 1/2)](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/test2.1.txt)     
 [Tests Stage 2(Part 3/4)](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/products.txt)     
-[Tests Stage 2(Part 5/6)]()       
+[Tests Stage 2(Part 5/6)](https://github.com/muhammadmulla3/BlueJ-Apps/blob/master/app213-products/tests/test2.1.txt)       
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
