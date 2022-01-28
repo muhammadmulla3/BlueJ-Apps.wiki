@@ -8,4 +8,4 @@ I'm on this course a long with my apprenticeship because of my passion for softw
 3. [App21-03-Products](https://github.com/muhammadmulla3/BlueJ-Apps/wiki/App21-03-Products)
 4. [App21-04-Stock]()
 5. [App21-05-Songs]()
-5. [App21-06-Zuul]()
+5. [App21-06-Zuul](https://github.com/muhammadmulla3/BlueJ-Apps/wiki/App-06-Zuul)
